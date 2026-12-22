@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweepTo", "SweepTo\SweepTo.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChangeAttributeScaling", "ChangeAttributeScaling\ChangeAttributeScaling.csproj", "{9C0C0CD5-536A-4E73-B94A-3898F749B81E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KeepMyOutfit", "KeepMyOutfit\KeepMyOutfit.csproj", "{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{9C0C0CD5-536A-4E73-B94A-3898F749B81E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9C0C0CD5-536A-4E73-B94A-3898F749B81E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9C0C0CD5-536A-4E73-B94A-3898F749B81E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
