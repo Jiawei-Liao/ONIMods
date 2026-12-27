@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompactSuitDocks", "Compact
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KeepMyOutfit", "KeepMyOutfit\KeepMyOutfit.csproj", "{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EndgameExperiment52B", "EndgameExperiment52B\EndgameExperiment52B.csproj", "{B84AF9CF-CD94-46A8-8488-AA2117A9B555}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4110FF7D-FFB5-4E05-BD71-647DE8AD74AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B84AF9CF-CD94-46A8-8488-AA2117A9B555}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B84AF9CF-CD94-46A8-8488-AA2117A9B555}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B84AF9CF-CD94-46A8-8488-AA2117A9B555}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B84AF9CF-CD94-46A8-8488-AA2117A9B555}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
